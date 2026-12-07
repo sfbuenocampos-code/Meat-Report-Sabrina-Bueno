@@ -1,7 +1,7 @@
 # Meat-Report-Sabrina-BuenoMeat Report — bacterial RpoB sequence analysis
 -------- PLEASE VIEW IN CODE MODE -------- 
 Declaration of AI Use
-Generative AI (ChatGPT, OpenAI) was used as a supporting tool throughout this assignment to:
+Generative AI was used as a supporting tool throughout this assignment to:
 - Clarify and understand the instructions and requirements of the assignment brief.
 - Organise the bioinformatics workflow and structure the Bash, Python and R scripts.
 - Suggest unfamiliar commands and functions when needed, ensuring that their purpose and functionality were understood before implementation.

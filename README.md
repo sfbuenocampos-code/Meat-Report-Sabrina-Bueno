@@ -1,6 +1,13 @@
 # Meat-Report-Sabrina-BuenoMeat Report — bacterial RpoB sequence analysis
 -------- PLEASE VIEW IN CODE MODE -------- 
-Bioinformatics workflow for five representative nucleotide sequences from food outlets: ORF prediction, protein identification, reference selection, multiple sequence alignment and phylogenetic inference. 
+Declaration of AI Use
+Generative AI (ChatGPT, OpenAI) was used as a supporting tool throughout this assignment to:
+- Clarify and understand the instructions and requirements of the assignment brief.
+- Organise the bioinformatics workflow and structure the Bash, Python and R scripts.
+- Suggest unfamiliar commands and functions when needed, ensuring that their purpose and functionality were understood before implementation.
+- Assist with troubleshooting, debugging and validating computational outputs.
+- Support the organisation, formatting and clarity of the README documentation.
+- Bioinformatics workflow for five representative nucleotide sequences from food outlets: ORF prediction, protein identification, reference selection, multiple sequence alignment and phylogenetic inference. 
 
 Software
 Python - 3.14.6; sequence processing

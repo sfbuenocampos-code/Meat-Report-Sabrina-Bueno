@@ -1,0 +1,2 @@
+number_sequences,alignment_length,matching_sequences,total_alignments_cells,total_gaps,overall_gap_percentage,conserved_positions,conserved_percentage,variable_positions,variable_percentage,gap_containing_positions,gap_position_percentage,gap_free_positions
+26,1565,26,40690,9828,24.15,406,25.94,634,40.51,525,33.55,1040

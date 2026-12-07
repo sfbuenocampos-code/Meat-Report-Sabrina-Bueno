@@ -1,0 +1,6 @@
+query_id,accession,annotation,organism,query_length,subject_length,percent_identity,query_coverage,e_value,bit_score
+outlet_08_seq092,WP_003641246,MULTISPECIES: DNA-directed RNA polymerase subunit beta,Lactiplantibacillus,1204,1204,100.0,100.0,0.0,2473.35
+outlet_02_seq053,WP_013582405,DNA-directed RNA polymerase subunit beta,Bifidobacterium longum,1187,1187,100.0,100.0,0.0,2443.31
+outlet_02_seq077,WP_000918667,MULTISPECIES: DNA-directed RNA polymerase subunit beta,Staphylococcus,1183,1183,100.0,100.0,0.0,2425.97
+outlet_05_seq033,WP_012751038,DNA-directed RNA polymerase subunit beta,Micrococcus luteus,1168,1168,100.0,100.0,0.0,2385.14
+outlet_05_seq074,WP_096163301,MULTISPECIES: DNA-directed RNA polymerase subunit beta,Brachybacterium,1162,1162,100.0,100.0,0.0,2361.64

@@ -1,0 +1,6 @@
+sequence_id,strand,reading_frame,orf_start,orf_end,dna_length_bp,protein_length_aa,number_of_candidate_orfs,selection_method
+outlet_05_seq074,+,1,1,3489,3489,1162,272,Longest complete ORF
+outlet_02_seq053,+,1,1,3564,3564,1187,297,Longest complete ORF
+outlet_05_seq033,+,1,1,3507,3507,1168,253,Longest complete ORF
+outlet_02_seq077,+,1,1,3552,3552,1183,419,Longest complete ORF
+outlet_08_seq092,+,1,1,3615,3615,1204,421,Longest complete ORF

@@ -1,0 +1,21 @@
+query_id,accession,annotation,organism,query_length,subject_length,percent_identity,query_coverage,e_value,bit_score
+outlet_02_seq053,WP_013582405,DNA-directed RNA polymerase subunit beta,Bifidobacterium longum,1187,1187,100.0,100.0,0.0,2443.31
+outlet_02_seq053,WP_251868742,DNA-directed RNA polymerase subunit beta,Bifidobacterium breve,1187,1187,99.49,100.0,0.0,2433.68
+outlet_02_seq053,WP_214375740,DNA-directed RNA polymerase subunit beta,Bifidobacterium colobi,1187,1187,98.32,100.0,0.0,2408.25
+outlet_02_seq053,WP_415694640,DNA-directed RNA polymerase subunit beta,Gardnerella vaginalis,1187,1188,90.3,99.92,0.0,2226.82
+outlet_02_seq077,WP_000918667,MULTISPECIES: DNA-directed RNA polymerase subunit beta,Staphylococcus,1183,1183,100.0,100.0,0.0,2425.97
+outlet_02_seq077,WP_327759653,DNA-directed RNA polymerase subunit beta,Staphylococcus aureus,1183,1183,99.92,100.0,0.0,2425.97
+outlet_02_seq077,WP_031787941,DNA-directed RNA polymerase subunit beta,Staphylococcus argenteus,1183,1183,99.75,100.0,0.0,2422.89
+outlet_02_seq077,WP_339302315,DNA-directed RNA polymerase subunit beta,Staphylococcus sp. FSL W8-0056,1183,1183,99.92,100.0,0.0,2424.82
+outlet_05_seq033,WP_012751038,DNA-directed RNA polymerase subunit beta,Micrococcus luteus,1168,1168,100.0,100.0,0.0,2385.14
+outlet_05_seq033,WP_184169854,DNA-directed RNA polymerase subunit beta,Micrococcus endophyticus,1168,1168,97.6,100.0,0.0,2339.3
+outlet_05_seq033,WP_067188465,DNA-directed RNA polymerase subunit beta,Micrococcus lylae,1168,1168,94.18,100.0,0.0,2247.63
+outlet_05_seq033,WP_345360685,DNA-directed RNA polymerase subunit beta,Citricoccus nitrophenolicus,1168,1173,90.71,100.0,0.0,2179.06
+outlet_05_seq074,WP_096163301,MULTISPECIES: DNA-directed RNA polymerase subunit beta,Brachybacterium,1162,1162,100.0,100.0,0.0,2361.64
+outlet_05_seq074,WP_114328543,DNA-directed RNA polymerase subunit beta,Brachybacterium alimentarium,1162,1162,99.91,100.0,0.0,2358.18
+outlet_05_seq074,WP_193116781,DNA-directed RNA polymerase subunit beta,Brachybacterium tyrofermentans,1162,1162,95.18,100.0,0.0,2264.19
+outlet_05_seq074,WP_058235310,DNA-directed RNA polymerase subunit beta,Devriesea agamarum,1162,1159,88.04,100.0,0.0,2095.86
+outlet_08_seq092,WP_003641246,MULTISPECIES: DNA-directed RNA polymerase subunit beta,Lactiplantibacillus,1204,1204,100.0,100.0,0.0,2473.35
+outlet_08_seq092,WP_058011659,DNA-directed RNA polymerase subunit beta,Lactiplantibacillus plantarum,1204,1204,99.92,100.0,0.0,2472.97
+outlet_08_seq092,WP_033609627,DNA-directed RNA polymerase subunit beta,Lactiplantibacillus paraplantarum,1204,1204,99.83,100.0,0.0,2469.5
+outlet_08_seq092,WP_152537314,DNA-directed RNA polymerase subunit beta,Liquorilactobacillus sucicola,1204,1201,88.47,99.34,0.0,2198.71

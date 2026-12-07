@@ -1,4 +1,5 @@
 # Meat-Report-Sabrina-BuenoMeat Report — bacterial RpoB sequence analysis
+-------- PLEASE VIEW IN CODE MODE -------- 
 Bioinformatics workflow for five representative nucleotide sequences from food outlets: ORF prediction, protein identification, reference selection, multiple sequence alignment and phylogenetic inference. 
 
 Software
